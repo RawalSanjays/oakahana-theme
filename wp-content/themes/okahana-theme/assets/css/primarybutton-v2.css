@@ -1,0 +1,1586 @@
+/* ========================================
+   ROOT COLORS (MANAGEABLE SYSTEM)
+======================================== */
+
+:root {
+    /* Brand Primary (Pink instead of Orange) */
+    --brand-primary: #E57CB5;
+    --brand-primary-light: #F4F4F4;
+    --brand-primary-dark: #C96AA0;
+    --primary-deep: #D45A9E;     /* Deeper pink for buttons */
+    --secondary-deep: #A8855D; 
+    /* Secondary (Beige from logo) */
+    --brand-secondary: #C2A27B;
+    --brand-secondary-dark: #B8956B;
+
+    /* Accent */
+    --accent-color: #F08AC0;
+
+    /* Neutrals & Text */
+    --text-main: #333333;
+    --text-dark: #1f3a5f;
+    --white: #ffffff;
+
+    /* Overlays */
+    --overlay-light: rgba(229, 124, 181, 0.15);
+    --overlay-dark: rgba(0, 0, 0, 0.3);
+}
+
+/* ========================================
+   PRIMARY SECTION
+======================================== */
+
+#primary-buttons {
+    background: var(--white);
+    padding: 60px 20px;
+}
+
+#primary-buttons .inner {
+    max-width: 1200px;
+    margin: 0 auto;
+}
+
+/* ========================================
+   PRIMARY BUTTONS (btn_01)
+======================================== */
+
+.btn_01 {
+    display: flex;
+    justify-content: space-between;
+    flex-wrap: wrap;
+    margin-bottom: 12px;
+    list-style: none;
+    padding: 0;
+}
+
+.btn_01 li {
+    width: 364px;
+    background-size: cover !important;
+    background-position: center !important;
+    position: relative;
+    z-index: 0;
+}
+.btn_01 li {
+    width: 364px;
+    background-size: cover !important;
+    background-position: center !important;
+    position: relative;
+    z-index: 0;
+}
+
+.btn_01 li:before {
+    content: "";
+    width: 100%;
+    height: 100%;
+    position: absolute;
+    left: 0;
+    top: 0;
+    background: var(--overlay-light);
+    z-index: -1;
+    transition: 0.3s ease;
+}
+
+.btn_01 li:hover:before {
+    background: var(--overlay-dark);
+}
+
+.btn_01 li a {
+    width: 100%;
+    height: 140px;
+    display: flex;
+    align-items: center;
+    color: var(--brand-primary);
+    font-size: 22px;
+    text-decoration: none;
+}
+
+.btn_01 li a em {
+    font-size: 22px;
+    display: block;
+    width: 100%;
+    height: 46px;
+    line-height: 46px;
+    background: rgba(255, 255, 255, 0.9);
+    font-style: normal;
+}
+
+.btn_01 li a span {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    position: relative;
+}
+
+.btn_01 li a span:after {
+    content: "";
+    width: 61px;
+    height: 1px;
+    background: var(--brand-primary);
+    position: absolute;
+    left: calc(94% - 40px);
+}
+
+.btn_01 li a span:before {
+    content: "";
+    width: 9px;
+    height: 9px;
+    background: var(--brand-primary-dark) !important;
+    position: absolute;
+    right: 61px;
+}
+
+.btn_01 li a:hover span:after {
+    animation: btn_feature 1s ease forwards;
+}
+/* brn one child */
+
+.btn_012 {
+    display: flex;
+    justify-content: space-between;
+    flex-wrap: wrap;
+    margin-top: 14px;
+    list-style: none;
+    padding: 0;
+}
+
+.btn_012 li {
+    width: 364px;
+    background-size: cover !important;
+    background-position: center !important;
+    position: relative;
+    z-index: 0;
+}
+.btn_012 li {
+    width: 364px;
+    background-size: cover !important;
+    background-position: center !important;
+    position: relative;
+    z-index: 0;
+}
+
+.btn_012 li:before {
+    content: "";
+    width: 100%;
+    height: 100%;
+    position: absolute;
+    left: 0;
+    top: 0;
+    background: var(--overlay-light);
+    z-index: -1;
+    transition: 0.3s ease;
+}
+
+.btn_012 li:hover:before {
+    background: var(--overlay-dark);
+}
+
+.btn_012 li a {
+    width: 100%;
+    height: 140px;
+    display: flex;
+    align-items: center;
+    color: var(--brand-primary);
+    font-size: 22px;
+    text-decoration: none;
+}
+
+.btn_012 li a em {
+    font-size: 22px;
+    display: block;
+    width: 100%;
+    height: 46px;
+    line-height: 46px;
+    background: rgba(255, 255, 255, 0.9);
+    font-style: normal;
+}
+
+.btn_012 li a span {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    position: relative;
+}
+
+.btn_012 li a span:after {
+    content: "";
+    width: 61px;
+    height: 1px;
+    background: var(--brand-primary);
+    position: absolute;
+    left: calc(94% - 40px);
+}
+
+.btn_012 li a span:before {
+    content: "";
+    width: 9px;
+    height: 9px;
+    background: var(--brand-primary-dark) !important;
+    position: absolute;
+    right: 61px;
+}
+
+.btn_012 li a:hover span:after {
+    animation: btn_feature 1s ease forwards;
+}
+
+/* ========================================
+   SECONDARY BUTTONS (btn_02) - FIXED
+======================================== */
+
+.btn_02 {
+    display: flex;
+    justify-content: center;
+    flex-wrap: wrap;
+    margin-top: 10px;
+    list-style: none;
+    padding: 0;
+}
+.btn_04 {
+    display: flex;
+    justify-content: center;
+    flex-wrap: wrap;
+    margin-top: 10px;
+    list-style: none;
+    padding: 0;
+}
+
+.btn_02 li {
+    margin-right: 21px;
+    margin-top: 21px;
+}
+.btn_04 li {
+    margin-right: 21px;
+    margin-top: 21px;
+}
+
+.btn_02 li:nth-child(4n),
+.btn_02 li:last-child {
+    margin-right: 0;
+}
+.btn_04 li:nth-child(4n),
+.btn_04 li:last-child {
+    margin-right: 0;
+}
+
+.btn_02 li a {
+    display: block;
+    width: 314px;
+    height: 75px;
+    line-height: 75px;
+    margin: 0 auto;
+    background: var(--secondary-deep) !important;
+    color: var(--white) !important;
+    text-decoration: none;
+    border: 1px solid var(--secondary-deep) !important;
+    font-size: 17px;
+    letter-spacing: 0.2em;
+    text-align: left;
+    padding-left: 50px;
+    transition: 0.3s ease;
+    box-shadow: 0 2px 5px rgba(0, 0, 0, 0.05);
+    box-sizing: border-box;
+    position: relative;
+}
+.btn_04 li a {
+    display: block;
+    width: 314px;
+    height: 75px;
+    line-height: 75px;
+    margin: 0 auto;
+    background: var(--secondary-deep) !important;
+    color: var(--white) !important;
+    text-decoration: none;
+    border: 1px solid var(--secondary-deep) !important;
+    font-size: 17px;
+    letter-spacing: 0.2em;
+    text-align: left;
+    padding-left: 50px;
+    transition: 0.3s ease;
+    box-shadow: 0 2px 5px rgba(0, 0, 0, 0.05);
+    box-sizing: border-box;
+    position: relative;
+}
+.btn_02 li a span {
+    display: flex;
+    align-items: center;
+    position: relative;
+    color: var(--white) !important;
+}
+.btn_04 li a span {
+    display: flex;
+    align-items: center;
+    position: relative;
+    color: var(--white) !important;
+}
+
+.btn_02 li a span:after {
+    content: "";
+    width: 126px;
+    height: 1px;
+    background: var(--white) !important;
+    position: absolute;
+    left: 136px;
+    top: 50%;
+    transform: translateY(-50%);
+}
+.btn_04 li a span:after {
+    content: "";
+    width: 126px;
+    height: 1px;
+    background: var(--white) !important;
+    position: absolute;
+    left: 136px;
+    top: 50%;
+    transform: translateY(-50%);
+}
+
+.btn_02 li a span:before {
+    content: "";
+    width: 9px;
+    height: 9px;
+    background: var(--white) !important;
+    position: absolute;
+    right: 126px;
+    top: 50%;
+    transform: translateY(-50%);
+}
+
+.btn_02 li a:hover {
+    background: var(--white) !important;
+    color: var(--secondary-deep) !important;
+}
+
+.btn_02 li a:hover span {
+    color: var(--secondary-deep) !important;
+}
+
+.btn_02 li a:hover span:after {
+    background: var(--secondary-deep) !important;
+}
+
+.btn_02 li a:hover span:before {
+    background: var(--secondary-deep) !important;
+}
+
+.btn_04 li a span:before {
+    content: "";
+    width: 9px;
+    height: 9px;
+    background: var(--white) !important;
+    position: absolute;
+    right: 126px;
+    top: 50%;
+    transform: translateY(-50%);
+}
+
+.btn_04 li a:hover {
+    background: var(--white) !important;
+    color: var(--secondary-deep) !important;
+}
+
+.btn_04 li a:hover span {
+    color: var(--secondary-deep) !important;
+}
+
+.btn_04 li a:hover span:after {
+    background: var(--secondary-deep) !important;
+}
+
+.btn_04 li a:hover span:before {
+    background: var(--secondary-deep) !important;
+}
+
+/* ========================================
+   ANIMATIONS
+======================================== */
+
+@keyframes btn_feature {
+    0% { opacity: 0; width: 0; }
+    100% { opacity: 1; width: 40px; }
+}
+
+@keyframes btn_feature_bottom {
+    0% { opacity: 0; width: 0; }
+    100% { opacity: 1; width: 42px; }
+}
+
+/* Container and Layout */
+.medical-service-wrap { padding: 60px 0; background: #fff; }
+.medical-service-wrap .inner { max-width: 1000px; margin: 0 auto; padding: 0 20px; }
+
+/* Service Card Design */
+.clinic-service-card { margin-bottom: 80px; }
+
+.dept-title {
+    font-size: 24px;
+    color: var(--brand-primary-dark);
+    margin-bottom: 25px;
+    padding-left: 15px;
+    border-left: 5px solid var(--brand-primary-dark);
+    font-weight: bold;
+}
+
+/* Flexbox Row */
+.clinic-item-row {
+    display: flex;
+    gap: 30px;
+    margin-bottom: 25px;
+}
+
+.clinic-item-media { flex: 0 0 38%; }
+.clinic-item-media img { width: 100%; border-radius: 6px; box-shadow: 0 4px 12px rgba(0,0,0,0.08); }
+
+.clinic-item-content { flex: 1; }
+
+/* Symptom Highlight Box */
+.symptom-box {
+    background: #fff5f5;
+    padding: 15px 20px;
+    border-radius: 8px;
+    border-left: 3px solid var(--brand-secondary-dark);
+    margin-bottom: 15px;
+}
+
+.symptom-label { color: var(--brand-secondary-dark); font-weight: bold; font-size: 14px; margin-bottom: 10px; }
+
+.symptom-box ul { list-style: none; padding: 0; }
+.symptom-box ul li {
+    font-size: 15px;
+    font-weight: bold;
+    color: #333;
+    padding-left: 18px;
+    position: relative;
+    margin-bottom: 5px;
+}
+.symptom-box ul li::before { content: "●"; position: absolute; left: 0; color: var(--brand-secondary-dark); font-size: 10px; top: 2px; }
+
+.dept-description { line-height: 1.8; color: #555; font-size: 15px; }
+
+/* Disease Panel Table */
+.disease-list-panel table { width: 100%; border-collapse: collapse; background: #fdfdfd; }
+.disease-list-panel th {
+    width: 130px;
+    background: var(--brand-primary-dark);
+    color: #fff;
+    padding: 12px;
+    font-size: 13px;
+    border: 1px solid var(--brand-primary-dark);
+}
+.disease-list-panel td {
+    padding: 12px 15px;
+    font-size: 14px;
+    border: 1px solid #ddd;
+    color: #444;
+}
+
+/* Responsive */
+@media (max-width: 768px) {
+    .clinic-item-row { flex-direction: column; }
+    .clinic-item-media { width: 100%; }
+    .disease-list-panel th { width: 90px; font-size: 12px; }
+}
+
+/* レイアウト基本設定 */
+.clinic-page-main { background: #fff; overflow: hidden; }
+.inner { max-width: 1100px; margin: 0 auto; padding: 0 20px; }
+
+/* コンセプト */
+.clinic-concept { padding: 80px 0; text-align: center; background: #fcfcfc; }
+.concept-message h3 { font-size: 28px; color: var(--brand-primary-dark); margin-bottom: 25px; }
+.concept-message p { line-height: 2; color: #444; }
+
+/* 診療案内・予約カード */
+.hospital-info-grid { padding: 60px 0; }
+.info-flex { display: flex; gap: 40px; }
+.time-table-card, .reservation-card { 
+    flex: 1; padding: 35px; border-radius: 12px; 
+    box-shadow: 0 10px 30px rgba(0,0,0,0.05); background: #fff;
+}
+.info-flex p{
+    color: tex;
+}
+.info-flex h4 { font-size: 22px; color: var(--brand-primary-dark); margin-bottom: 20px; border-left: 5px solid var(--brand-primary-dark); padding-left: 15px; }
+
+/* テーブルスタイル */
+.clinic-time-table { width: 100%; border-collapse: collapse; text-align: center; margin-bottom: 15px; font-size: 14px; }
+.clinic-time-table th { background: #0c2b60; color: #fff; padding: 10px; border: 1px solid var(--brand-primary-dark) }
+.clinic-time-table td { padding: 10px; border: 1px solid #eee; }
+
+/* 予約ボタン */
+.web-reserve-btn { 
+    display: block; background: var(--brand-primary-dark); color: #fff; text-align: center; 
+    padding: 15px; border-radius: 50px; text-decoration: none; font-weight: bold; margin: 20px 0;
+}
+.notice-box { background: #fff5f5; padding: 20px; border-radius: 8px; font-size: 13px; line-height: 1.6; }
+
+/* ========================================
+   CLINIC PAGE SYSTEM (ROOT-BASED)
+======================================== */
+
+.clinic-page-main { 
+    background: var(--white); 
+    color: var(--text-main);
+    overflow: hidden; 
+}
+
+.inner { 
+    max-width: 1100px; 
+    margin: 0 auto; 
+    padding: 0 20px; 
+}
+
+/* --- Concept Section --- */
+.clinic-concept { 
+    padding: 80px 0; 
+    text-align: center; 
+    background: var(--brand-primary-light);
+}
+
+.concept-message h3 { 
+    font-size: 28px; 
+    color: var(--brand-primary-dark); 
+    margin-bottom: 25px; 
+}
+
+/* --- Hospital Info Grid --- */
+.hospital-info-grid { padding: 60px 0; }
+.info-flex { display: flex; gap: 40px; }
+
+.time-table-card, .reservation-card { 
+    flex: 1; 
+    padding: 35px; 
+    border-radius: 12px; 
+    background: var(--white);
+    border: 1px solid var(--brand-primary-light);
+    box-shadow: 0 10px 30px rgba(0,0,0,0.05); 
+}
+
+.info-flex h4 { 
+    font-size: 22px; 
+    color: var(--text-dark); 
+    margin-bottom: 20px; 
+    border-left: 5px solid var(--brand-primary);
+    padding-left: 15px; 
+}
+
+/* --- Clinic Time Table --- */
+.clinic-time-table { 
+    width: 100%; 
+    border-collapse: collapse; 
+    text-align: center; 
+    margin-bottom: 15px; 
+}
+
+.clinic-time-table th { 
+    background: var(--brand-primary); 
+    color: var(--white); 
+    padding: 10px; 
+    border: 1px solid var(--brand-primary); 
+}
+
+.clinic-time-table td { 
+    padding: 10px; 
+    border: 1px solid var(--brand-primary-light); 
+}
+
+/* --- Reservation Button --- */
+.web-reserve-btn { 
+    display: block; 
+    background: var(--brand-primary); 
+    color: var(--white); 
+    text-align: center; 
+    padding: 16px; 
+    border-radius: 50px; 
+    text-decoration: none; 
+    font-weight: bold; 
+    margin: 20px 0;
+    transition: background 0.3s ease;
+}
+
+.web-reserve-btn:hover {
+    background: var(--brand-primary-dark);
+}
+
+.notice-box { 
+    background: var(--overlay-light);
+    padding: 20px; 
+    border-radius: 8px; 
+    color: var(--text-main);
+}
+
+
+.staff-detail-row { 
+    display: flex; 
+    align-items: center; 
+    gap: 60px; 
+    margin-bottom: 80px; 
+    background: var(--white); 
+    padding: 40px; 
+    border-radius: 20px;
+    border: 1px solid var(--brand-primary-light);
+}
+
+.staff-visual { 
+     position: relative; }
+
+ .specialty-tag {
+    position: absolute;
+    bottom: -15px;
+    left: 50%;
+    transform: translateX(-50%);
+    background: var(--secondary-deep);
+    color: var(--white);
+    padding: 13px 20px;
+    border-radius: 27px;
+    font-size: 16px;
+    width: 90%;
+    text-align: center;
+}
+
+.staff-body .post { 
+    color: var(--brand-primary); 
+    font-weight: bold; 
+}
+
+.staff-body h4 { 
+    font-size: 32px; 
+    color: var(--brand-primary-dark);
+    border-bottom: 2px solid var(--brand-primary-light);
+    padding-bottom: 10px;
+    margin-bottom: 20px; 
+}
+
+.profile-list dt { 
+    font-weight: bold; 
+    color: var(--brand-secondary-dark);
+    margin-top: 15px; 
+}
+.profile-list dd { 
+     
+    color: var(--text-main);
+    margin-top: 13px; 
+}
+
+/* --- Referral Section --- */
+.referral-network { padding: 80px 0; }
+
+.referral-box { 
+    background: linear-gradient(135deg, var(--brand-primary), var(--brand-primary-dark)); 
+    color: var(--white); 
+    padding: 50px; 
+    border-radius: 20px; 
+    text-align: center;
+}
+
+.partner-hospital { 
+    margin-top: 30px; 
+    padding-top: 20px; 
+    border-top: 1px solid rgba(255,255,255,0.3); 
+}
+
+/* --- Responsive --- */
+@media (max-width: 900px) {
+    .info-flex, .staff-detail-row { 
+        flex-direction: column; 
+        gap: 30px; 
+        padding: 20px;
+    }
+    .staff-visual { width: 100%; }
+}
+
+.staff-list {
+    display: flex;
+    margin-bottom: -36px;
+    gap: 40px;
+}
+
+.staff-list .staff-detail-row {
+    width: 50%;
+}
+
+.staff-list .staff-detail-row.reverse {
+    flex-direction: row;
+}
+@media (max-width: 768px) {
+    .staff-intro-area {
+        padding: 60px 0;
+    }
+    
+    /* Change to ONE COLUMN on mobile */
+    .staff-list {
+        flex-direction: column !important;
+        gap: 40px;
+    }
+    
+    /* Each staff takes FULL width */
+    .staff-list .staff-detail-row {
+        width: 100% !important;
+    }
+    
+    /* Stack image on top, text below */
+    .staff-detail-row { 
+        flex-direction: column !important;
+        padding: 25px;
+        gap: 25px;
+        text-align: center;
+    }
+    
+    /* Image full width on mobile */
+    .staff-visual {
+        flex: 0 0 auto;
+        width: 100%;
+        max-width: 260px;
+        margin: 0 auto;
+    }
+    
+    /* Specialty tag - moves below image (not overlay) */
+    .specialty-tag {
+    position: absolute;
+    bottom: -15px;
+    left: 50%;
+    transform: translateX(-50%);
+    background: var(--brand-secondary);
+    color: var(--white);
+    padding: 13px 20px;
+    border-radius: 27px;
+    font-size: 16px;
+    width: 90%;
+    text-align: center;
+}
+    
+    /* Smaller heading on mobile */
+    .staff-body h4 {
+        font-size: 22px;
+    }
+    
+    /* Adjust spacing */
+    .profile-list dt {
+        margin-top: 12px;
+    }
+    
+    .profile-list dd {
+        font-size: 13px;
+    }
+     .btn_04 li a {
+           width: 264px!important;
+       
+    }
+    .btn_04 li a span:after {
+    left: 86px !important;
+}
+}
+
+/* ========================================
+   EXTRA SMALL (UNDER 480px)
+======================================== */
+
+@media (max-width: 480px) {
+    .staff-list {
+        gap: 0px;
+        margin-bottom: -56px;
+    }
+    .btn_04 li a span:after {
+    left: 86px !important;
+}
+    .staff-detail-row {
+        padding: 20px;
+    }
+    
+    .staff-visual {
+        max-width: 220px;
+    }
+    
+    .staff-body h4 {
+        font-size: 20px;
+    }
+    
+    .specialty-tag {
+        
+        padding: 5px 10px;
+    }
+    .btn_04 li a {
+           width: 264px!important;
+       
+    }
+}
+
+/* ========================================
+   GLOBAL TEXT CONSISTENCY FIX
+======================================== */
+
+/* Base paragraph style */
+p {
+    font-size: 18px !important;
+    line-height: 1.6 !important;
+    margin-block-start: 1em !important;
+    margin-block-end: 1em !important;
+    margin-inline-start: 0px!important;
+    margin-inline-end: 0px !important;
+    unicode-bidi: isolate !important;
+    color: #333 !important;
+}
+
+.group-subtitle p {
+    font-size: 18px !important;
+    line-height: 1.6 !important;
+    color: #333 !important;
+    
+    margin-bottom: 20px !important;
+}
+.group-content p {
+    font-size: 18px !important;
+    line-height: 1.5 !important;
+    
+    margin-bottom: 20px !important;
+}
+
+@media (max-width: 768px) {
+    #okana-group {
+        padding: 60px 20px;
+    }
+    .group-title strong {
+        font-size: 24px;
+    }
+    .group-subtitle p {
+        font-size: 14px !important;
+    }
+    .group-content h3 {
+        font-size: 22px;
+    }
+    .group-content p {
+        font-size: 12px !important;
+        line-height: 1.6!important;
+    }
+      .btn_04 li a span:after {
+    left: 86px !important;
+}
+}
+
+/* Headings */
+h1 {
+    font-size: 42px !important;
+    color: var(--brand-primary-dark) !important;
+    margin-bottom: 25px !important;
+    font-weight: 600 !important;
+}
+
+h2 {
+    font-size: 32px !important;
+    color: var(--brand-primary-dark) !important;
+    margin-bottom: 25px !important;
+    font-weight: 600 !important;
+}
+
+h3 {
+    font-size: 27px !important;
+    color: var(--brand-primary) !important;
+    margin-bottom: 20px !important;
+    font-weight: 500 !important;
+}
+
+h4 {
+    font-size: 22px !important;
+    color: var(--brand-primary)!important;
+    margin-bottom: 15px !important;
+    font-weight: 500 !important;
+}
+h4.widget-title {
+    margin-top: 45px !important;
+}
+
+
+/* Lists */
+ul:not(.btn_01):not(.btn_02):not(.symptom-box ul),
+ol {
+    color: var(--text-main) !important;
+    line-height: 1.8 !important;
+}
+/* ========================================
+   MOBILE FIX
+======================================== */
+
+@media (max-width: 768px) {
+
+    .btn_01,
+    .btn_012a {
+        flex-direction: column;
+        gap: 15px;
+    }
+  
+    .btn_01 li,
+    .btn_012 li{
+        width: 100% !important;
+        margin-right: 0 !important;
+    }
+
+  
+    .btn_01 li a,
+    .btn_012 li a{
+        width: 100% !important;
+        box-sizing: border-box;
+    }
+     
+
+   
+
+    
+    .btn_01 li a em {
+        
+        line-height: normal !important;
+        height: auto !important;
+        padding: 12px;
+    }
+
+    .btn_01 li a span:after,
+    .btn_012 li a span:after {
+        display: block;
+    }
+
+    .btn_01 li a span:before,
+    .btn_012 li a span:before {
+        display: block;
+    }
+
+    
+  
+   
+
+  
+}
+
+/* ========================================
+   iPHONE 6/7/8 SMALL SCREEN FIX
+======================================== */
+
+@media screen and (max-width: 375px) {
+
+    p {
+        font-size: 12px !important;
+        line-height: 1.7 !important;
+    }
+
+    h1 {
+        font-size: 26px !important;
+    }
+
+    h2 {
+        font-size: 22px !important;
+        margin-bottom: 18px !important;
+    }
+
+    h3 {
+        font-size: 18px !important;
+        margin-bottom: 14px !important;
+    }
+
+    h4 {
+        font-size: 16px !important;
+    }
+
+    .inner {
+        padding: 0 14px !important;
+    }
+
+    .btn_01,
+    .btn_012{
+        gap: 12px !important;
+    }
+
+    .btn_01 li a,
+    .btn_012 li a {
+        height: 90px !important;
+    }
+
+    .btn_01 li a em,
+    .btn_012 li a em {
+        font-size: 15px !important;
+        padding: 10px !important;
+    }
+
+   
+
+    .btn_04 li a {
+           width: 264px!important;
+       
+    }
+.btn_04 li a span:after {
+    left: 86px !important;
+}
+  
+
+        .box_02 .tel a {
+        
+        padding: 12px 35px;
+    }
+    .schedule p {
+        font-size: 13px !important;
+    
+    }
+     .group-subtitle p {
+        font-size: 13px !important;
+    }
+        .group-content p {
+        font-size: 11px !important;
+        line-height: 1.6 !important;
+    }
+}
+
+/* ========================================
+   MOBILE VIEWPORT FIT FIX
+   Desktop styles are intentionally untouched.
+======================================== */
+@media (max-width: 768px) {
+    html,
+    body {
+        width: 100% !important;
+        max-width: 100% !important;
+        overflow-x: hidden !important;
+    }
+
+    *,
+    *::before,
+    *::after {
+        box-sizing: border-box;
+    }
+
+    .wrapper,
+    #main,
+    main,
+    section,
+    header,
+    footer,
+    .inner,
+    .container,
+    .staff-container,
+    .bp-container,
+    .fp-container,
+    .ap-container,
+    .tp-container,
+    .group-container,
+    .footer-container,
+    .medical-service-wrap .inner,
+    .okahana-inner,
+    #trimming-content-area .inner {
+        width: 100% !important;
+        max-width: 100% !important;
+    }
+
+    .inner,
+    .container,
+    .staff-container,
+    .bp-container,
+    .fp-container,
+    .ap-container,
+    .tp-container,
+    .group-container,
+    .footer-container,
+    .medical-service-wrap .inner,
+    .okahana-inner,
+    #trimming-content-area .inner {
+        padding-left: 15px !important;
+        padding-right: 15px !important;
+    }
+
+    img,
+    video,
+    canvas,
+    svg,
+    iframe {
+        max-width: 100% !important;
+    }
+
+    iframe {
+        display: block;
+    }
+
+    table {
+        max-width: 100%;
+    }
+
+    .info-left,
+    .info-schedule,
+    .feed-container,
+    .group-item,
+    .calendar-box,
+    .access-info,
+    .access-map,
+    .service-section,
+    .service-image,
+    .service-details,
+    .staff-detail-row,
+    .staff-body,
+    .staff-visual,
+    .clinic-item-media,
+    .staff-card,
+    .link-card,
+    .medical-card,
+    .okahana-service-box,
+    .okahana-concern-box,
+    .okahana-feature-text,
+    .okahana-option-text {
+        min-width: 0 !important;
+        max-width: 100% !important;
+    }
+
+    .info-top,
+    .info-bottom,
+    .group-list,
+    .two-calendars,
+    .access-content,
+    .service-layout,
+    .staff-list,
+    .staff-detail-row,
+    .clinic-item,
+    .okahana-features-list li,
+    .okahana-option-list li {
+        width: 100% !important;
+        max-width: 100% !important;
+    }
+
+    .links-grid {
+        grid-template-columns: repeat(2, minmax(0, 1fr)) !important;
+        gap: 12px !important;
+    }
+
+    .quick-service-links1,
+    .service-content-wrapper,
+    .staff-intro-area,
+    #calendar-section,
+    #access-section,
+    #trimming-content-area {
+        padding-left: 0 !important;
+        padding-right: 0 !important;
+    }
+
+    .service-section,
+    .access-info,
+    .access-map,
+    .calendar-box,
+    .okahana-service-box,
+    .okahana-concern-box {
+        padding-left: 18px !important;
+        padding-right: 18px !important;
+    }
+
+    .btn,
+    .btn_01,
+    .btn_012,
+    .btn_012a,
+    .btn_04 {
+        width: 100% !important;
+        max-width: 100% !important;
+    }
+
+    .btn a
+    {
+        width: 100% !important;
+        max-width: 100% !important;
+    }
+.logo-wrapper {
+        display: flex !important;
+        align-items: center !important;
+        justify-content: flex-start !important;
+        min-width: 0 !important;
+        max-width: calc(100% - 56px) !important;
+        width: 100% !important;
+        padding: 0px 8px 11px 2px !important;
+        overflow: hidden !important;
+        gap: 6px !important;
+    }
+  .logo-text,
+.mobile-logo-text {
+    display: flex !important;
+    flex-direction: column !important;
+    justify-content: center !important;
+    line-height: 1.1 !important;
+    overflow: hidden !important;
+    padding-top: 1px !important;
+}
+
+.logo-wrapper img,
+.logo-wrapper .logo-img,
+.logo-wrapper .custom-logo {
+    display: block !important;
+    margin: 0 !important;
+    vertical-align: middle !important;
+    max-height: 46px !important;
+    width: auto !important;
+    object-fit: contain !important;
+}
+    .mobile-nav {
+        width: min(86vw, 360px) !important;
+        max-width: 100vw !important;
+    }
+
+    .spNav {
+        display: block !important;
+        position: fixed !important;
+        left: 0 !important;
+        right: 0 !important;
+        bottom: -32px !important;
+        width: 100% !important;
+        z-index: 9999 !important;
+        background: var(--secondary-deep) !important;
+        padding-bottom: env(safe-area-inset-bottom) !important;
+        box-shadow: 0 -4px 14px rgba(0, 0, 0, 0.12) !important;
+    }
+
+    .spNav ul {
+        display: grid !important;
+        grid-template-columns: repeat(6, minmax(0, 1fr)) !important;
+        margin: 0 !important;
+        padding: 0 !important;
+        list-style: none !important;
+        width: 100% !important;
+    }
+
+    .spNav ul li {
+        width: auto !important;
+        min-width: 0 !important;
+        list-style: none !important;
+        text-align: center !important;
+    }
+
+    .spNav ul li a {
+        display: flex !important;
+        align-items: center !important;
+        justify-content: center !important;
+        width: 100% !important;
+        min-height: 58px !important;
+        padding: 7px 2px 6px !important;
+        color: var(--white) !important;
+        font-size: 10px !important;
+        line-height: 1.2 !important;
+        font-family: 'Noto Sans JP', sans-serif !important;
+        text-decoration: none !important;
+        white-space: normal !important;
+        word-break: keep-all !important;
+        overflow-wrap: anywhere !important;
+    }
+
+    .spNav ul li a span {
+        display: block !important;
+        width: 100% !important;
+        padding-top: 24px !important;
+        line-height: 1.15 !important;
+        background-position: center top !important;
+        background-repeat: no-repeat !important;
+    }
+
+    .spNav ul li.tel a span {
+        background-image: url("../images/ico_tel_01.svg") !important;
+        background-size: 15px !important;
+    }
+
+    .spNav ul li.yoyaku a span {
+        background-image: url("../images/ico_yoyaku_01.png") !important;
+        background-size: 17px !important;
+    }
+
+    .spNav ul li.line a span {
+        background-image: url("../images/ico_sp_01.svg") !important;
+        background-size: 12px !important;
+    }
+
+    .spNav ul li.parking a span {
+        background-image: url("../images/ico_parking_01.svg") !important;
+        background-size: 17px !important;
+    }
+
+    .spNav ul li.night a span {
+        background-image: url("../images/ico_night_01.svg") !important;
+        background-size: 16px !important;
+    }
+
+    .spNav ul li.pagetop a span {
+        background-image: url("../images/ico_arrow_01.svg") !important;
+        background-size: 16px !important;
+    }
+
+    body {
+        padding-bottom: calc(64px + env(safe-area-inset-bottom)) !important;
+    }
+}
+
+@media (max-width: 480px) {
+    .links-grid {
+        grid-template-columns: minmax(0, 1fr) !important;
+    }
+
+    .service-section,
+    .access-info,
+    .access-map,
+    .calendar-box,
+    .okahana-service-box,
+    .okahana-concern-box,
+    .staff-detail-row {
+        padding-left: 14px !important;
+        padding-right: 14px !important;
+    }
+
+    .btn {
+        flex-direction: column !important;
+    }
+
+    .mobile-nav {
+        width: 100vw !important;
+    }
+
+    .spNav ul li a {
+        min-height: 56px !important;
+        font-size: 10px !important;
+        padding-left: 1px !important;
+        padding-right: 1px !important;
+    }
+
+    .spNav ul li a span {
+        padding-top: 22px !important;
+    }
+}
+
+@media (max-width: 340px) {
+    .spNav ul li a {
+        min-height: 54px !important;
+        font-size: 8px !important;
+    }
+
+    .spNav ul li a span {
+        padding-top: 21px !important;
+    }
+    
+}
+
+/* Restore the home info section after the generic mobile fit rules. */
+@media (max-width: 768px) {
+    #info {
+        padding: 50px 15px !important;
+    }
+
+    #info .inner {
+        padding-left: 0 !important;
+        padding-right: 0 !important;
+    }
+
+    #info .info-top,
+    #info .info-bottom {
+        display: flex !important;
+        flex-wrap: wrap !important;
+        gap: 28px !important;
+        width: 100% !important;
+        max-width: 100% !important;
+    }
+
+    #info .info-top {
+        margin-bottom: 32px !important;
+    }
+
+    #info .info-left,
+    #info .info-schedule,
+    #info .feed-container {
+        flex: 1 1 320px !important;
+        min-width: 0 !important;
+        max-width: 100% !important;
+    }
+
+    #info .info-left {
+        text-align: center !important;
+    }
+
+    #info .info-left .tel a {
+        display: block !important;
+        width: auto !important;
+        max-width: 100% !important;
+        margin-bottom: 16px !important;
+        font-size: clamp(28px, 7vw, 38px) !important;
+        line-height: 1.2 !important;
+        white-space: nowrap !important;
+    }
+
+    #info .info-left .tel a small {
+        font-size: 0.55em !important;
+    }
+
+    #info .info-left .btn {
+        display: flex !important;
+        flex-direction: row !important;
+        flex-wrap: wrap !important;
+        justify-content: center !important;
+        gap: 10px !important;
+        width: auto !important;
+        max-width: none !important;
+    }
+
+    #info .info-left .btn div {
+        flex: 0 1 auto !important;
+        width: auto !important;
+    }
+
+    #info .info-left .btn a {
+        display: inline-flex !important;
+        align-items: center !important;
+        justify-content: center !important;
+        width: auto !important;
+        max-width: none !important;
+        min-width: 96px !important;
+        padding: 10px 16px !important;
+        font-size: 14px !important;
+        line-height: 1.3 !important;
+        white-space: nowrap !important;
+    }
+
+    #info .schedule {
+        width: 100% !important;
+        overflow-x: auto !important;
+        -webkit-overflow-scrolling: touch;
+    }
+
+    #info .schedule table {
+        display: table !important;
+        width: 100% !important;
+        min-width: 500px !important;
+        white-space: normal !important;
+    }
+
+    #info .schedule th,
+    #info .schedule td {
+        padding: 8px 6px !important;
+        font-size: 13px !important;
+    }
+
+    #info .schedule p {
+        font-size: 13px !important;
+        line-height: 1.7 !important;
+    }
+
+    #info .feed-container {
+        margin-top: 0 !important;
+        padding: 16px !important;
+        border-radius: 10px !important;
+    }
+
+    #info .feed-container h3 {
+        font-size: 20px !important;
+    }
+
+    #info .news-scroll li {
+        align-items: center !important;
+    }
+
+ 
+}
+
+@media (max-width: 480px) {
+    #info {
+        padding: 34px 10px !important;
+    }
+
+    #info .info-top,
+    #info .info-bottom {
+        display: flex !important;
+        flex-direction: column !important;
+        gap: 20px !important;
+        margin-bottom: 22px !important;
+    }
+
+    #info .info-left,
+    #info .info-schedule,
+    #info .feed-container {
+        flex: 0 0 auto !important;
+        width: 100% !important;
+        max-width: 100% !important;
+    }
+
+    #info .info-left .tel a {
+        font-size: 27px !important;
+        white-space: nowrap !important;
+        margin-bottom: 12px !important;
+    }
+
+    #info .info-left .btn {
+        display: grid !important;
+        grid-template-columns: repeat(3, minmax(0, 1fr)) !important;
+        gap: 7px !important;
+        width: 100% !important;
+        max-width: 100% !important;
+    }
+
+    #info .info-left .btn div {
+        width: 100% !important;
+    }
+
+    #info .info-left .btn a {
+        width: 100% !important;
+        min-width: 0 !important;
+        padding: 10px 4px !important;
+        font-size: 12px !important;
+        line-height: 1.2 !important;
+    }
+
+    #info .schedule {
+        overflow-x: visible !important;
+    }
+
+    #info .schedule table {
+        min-width: 0 !important;
+        table-layout: fixed !important;
+    }
+
+    #info .schedule th,
+    #info .schedule td {
+        padding: 6px 2px !important;
+        font-size: 11px !important;
+    }
+
+    #info .schedule .time-slot {
+        width: 82px !important;
+        font-size: 10px !important;
+        line-height: 1.25 !important;
+    }
+
+    #info .feed-container {
+        margin-top: 0 !important;
+        padding: 14px 12px !important;
+    }
+
+    #info .news-scroll li {
+        flex-wrap: wrap !important;
+        gap: 6px 10px !important;
+    }
+
+    #info .date {
+        min-width: 78px !important;
+        font-size: 12px !important;
+    }
+
+    #info .news-item,
+    #info .blog-item a {
+        font-size: 13px !important;
+        line-height: 1.45 !important;
+    }
+
+    #info .blog-item img {
+        width: 68px !important;
+        height: 68px !important;
+        flex: 0 0 68px !important;
+    }
+}
+
+@media (max-width: 360px) {
+    #info .info-left .tel a {
+        font-size: 24px !important;
+    }
+
+    #info .info-left .btn a {
+        font-size: 11px !important;
+    }
+
+    #info .schedule th,
+    #info .schedule td {
+        font-size: 10px !important;
+    }
+
+    #info .schedule .time-slot {
+        width: 74px !important;
+        font-size: 9px !important;
+    }
+}

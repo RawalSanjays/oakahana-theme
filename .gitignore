@@ -1,0 +1,17 @@
+# Ignore everything
+*
+
+# Allow gitignore
+!.gitignore
+
+# Allow wp-content
+!wp-content/
+
+# Allow themes
+!wp-content/themes/
+
+# Allow okahana theme
+!wp-content/themes/okahana-theme/
+
+# Allow all files inside theme
+!wp-content/themes/okahana-theme/**
